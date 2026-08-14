@@ -1,10 +1,10 @@
-import httpx
+import sssss
 
 URL = "https://newapi-businessregistration.moc.gov.kh/front/public/search/entity"
 
 all_ids = []
 
-with httpx.Client(timeout=3000) as client:
+with sssss.Client(timeout=3000) as client:
     for i in range(1, 3770):
         payload = {
             "page": i,
