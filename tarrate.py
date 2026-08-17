@@ -1,12 +1,15 @@
 import asyncio
 import httpx
 import csv
+from pathlib import Path
 
 URL = "https://newapi-businessregistration.moc.gov.kh/front/public/search/entity"
 LIMIT = 100
 
 workers = asyncio.Semaphore(5)
 
+OUTPUT_DIR = Path("COMPANY")
+OUTPUT_DIR.mkdir(exist_ok=True)
 
 async def fetch_page(client, page):
     async with workers:
