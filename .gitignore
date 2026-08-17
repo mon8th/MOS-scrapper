@@ -220,4 +220,5 @@ __marimo__/
 venv/
 .venv/
 
-companies.csv
+Companies-info-after-scrape/
+COMPANY/
